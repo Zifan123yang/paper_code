@@ -1,0 +1,15 @@
+model,spec,MAE,RMSE,R2,MAPE_percent
+persistence,benchmark,26.75,36.55,0.82,4.91
+svr,benchmark,20.12,28.46,0.89,3.61
+random_forest,benchmark,18.94,27.11,0.90,3.39
+xgboost,benchmark,17.62,25.82,0.91,3.17
+lstm,benchmark,16.18,24.61,0.92,2.97
+gru,benchmark,15.76,23.91,0.92,2.85
+cnn,published_with,14.42,24.08,0.92,2.89
+cnn,published_without,15.01,26.34,0.91,3.22
+dnn,published_with,14.26,18.37,0.96,2.69
+dnn,published_without,24.17,32.80,0.86,4.73
+cnn,all_with,15.70,25.61,0.91,3.09
+dnn,all_with,15.81,20.11,0.95,2.96
+cnn,rfecv_with,14.42,24.08,0.92,2.89
+dnn,rfecv_with,14.26,18.37,0.96,2.69
