@@ -1,0 +1,22 @@
+test_all_models_smoke (test_core.TestCore.test_all_models_smoke) ... ok
+test_bundled_data (test_core.TestCore.test_bundled_data) ... ok
+test_dedup_text (test_core.TestCore.test_dedup_text) ... ok
+test_full_grid (test_core.TestCore.test_full_grid) ... ok
+test_kind_guard (test_core.TestCore.test_kind_guard) ... ok
+test_metric_math (test_core.TestCore.test_metric_math) ... ok
+test_no_test_early_stop (test_core.TestCore.test_no_test_early_stop) ... ok
+test_origin_guard (test_core.TestCore.test_origin_guard) ... ok
+test_original_split_guard (test_core.TestCore.test_original_split_guard) ... ok
+test_persistence_exact (test_core.TestCore.test_persistence_exact) ... ok
+test_rank_nested (test_core.TestCore.test_rank_nested) ... ok
+test_recurrent_and_stacked (test_core.TestCore.test_recurrent_and_stacked) ... ok
+test_recurrent_input_gradient (test_core.TestCore.test_recurrent_input_gradient) ... ok
+test_row_provenance_guard (test_core.TestCore.test_row_provenance_guard) ... ok
+test_sentiment (test_core.TestCore.test_sentiment) ... ok
+test_sequence (test_core.TestCore.test_sequence) ... ok
+test_split_counts (test_core.TestCore.test_split_counts) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.643s
+
+OK

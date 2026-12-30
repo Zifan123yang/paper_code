@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+runs/
+ci_run/
+private_data/
+private_results/
+*.env
+.DS_Store
+
+data/*
+!data/*_template.csv
+!data/paper_reported_metrics.csv
+!data/data.csv
